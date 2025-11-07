@@ -1,0 +1,6 @@
+CMakeFiles/dual_gamepad.dir/pico-sdk/lib/tinyusb/src/class/dfu/dfu_rt_device.c.o: \
+ /Volumes/Development/dual_gamepad_pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_rt_device.c \
+ /Volumes/Development/dual_gamepad_pico/pico-sdk/lib/tinyusb/src/tusb_option.h \
+ /Volumes/Development/dual_gamepad_pico/pico-sdk/lib/tinyusb/src/common/tusb_compiler.h \
+ /Volumes/Development/dual_gamepad_pico/tusb_config.h \
+ /Volumes/Development/dual_gamepad_pico/pico-sdk/lib/tinyusb/src/common/tusb_mcu.h

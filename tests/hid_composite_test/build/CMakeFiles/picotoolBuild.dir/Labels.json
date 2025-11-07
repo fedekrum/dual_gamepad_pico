@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "/Volumes/Development/dual_gamepad_pico/tests/hid_composite_test/build/CMakeFiles/picotoolBuild"
+		},
+		{
+			"file" : "/Volumes/Development/dual_gamepad_pico/tests/hid_composite_test/build/CMakeFiles/picotoolBuild.rule"
+		},
+		{
+			"file" : "/Volumes/Development/dual_gamepad_pico/tests/hid_composite_test/build/CMakeFiles/picotoolBuild-complete.rule"
+		},
+		{
+			"file" : "/Volumes/Development/dual_gamepad_pico/tests/hid_composite_test/build/picotool/src/picotoolBuild-stamp/picotoolBuild-build.rule"
+		},
+		{
+			"file" : "/Volumes/Development/dual_gamepad_pico/tests/hid_composite_test/build/picotool/src/picotoolBuild-stamp/picotoolBuild-configure.rule"
+		},
+		{
+			"file" : "/Volumes/Development/dual_gamepad_pico/tests/hid_composite_test/build/picotool/src/picotoolBuild-stamp/picotoolBuild-download.rule"
+		},
+		{
+			"file" : "/Volumes/Development/dual_gamepad_pico/tests/hid_composite_test/build/picotool/src/picotoolBuild-stamp/picotoolBuild-install.rule"
+		},
+		{
+			"file" : "/Volumes/Development/dual_gamepad_pico/tests/hid_composite_test/build/picotool/src/picotoolBuild-stamp/picotoolBuild-mkdir.rule"
+		},
+		{
+			"file" : "/Volumes/Development/dual_gamepad_pico/tests/hid_composite_test/build/picotool/src/picotoolBuild-stamp/picotoolBuild-patch.rule"
+		},
+		{
+			"file" : "/Volumes/Development/dual_gamepad_pico/tests/hid_composite_test/build/picotool/src/picotoolBuild-stamp/picotoolBuild-test.rule"
+		},
+		{
+			"file" : "/Volumes/Development/dual_gamepad_pico/tests/hid_composite_test/build/picotool/src/picotoolBuild-stamp/picotoolBuild-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"picotoolBuild"
+		],
+		"name" : "picotoolBuild"
+	}
+}

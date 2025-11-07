@@ -1,0 +1,7 @@
+/Volumes/Development/dual_gamepad_pico/tests/hid_composite_test/build/_deps/picotool/picotool
+/Volumes/Development/dual_gamepad_pico/tests/hid_composite_test/build/_deps/picotool/picotoolTargets.cmake
+/Volumes/Development/dual_gamepad_pico/tests/hid_composite_test/build/_deps/picotool/picotoolTargets-release.cmake
+/Volumes/Development/dual_gamepad_pico/tests/hid_composite_test/build/_deps/picotool/picotoolConfig.cmake
+/Volumes/Development/dual_gamepad_pico/tests/hid_composite_test/build/_deps/picotool/picotoolConfigVersion.cmake
+/Volumes/Development/dual_gamepad_pico/tests/hid_composite_test/build/_deps/picotool/enc_bootloader.elf
+/Volumes/Development/dual_gamepad_pico/tests/hid_composite_test/build/_deps/picotool/enc_bootloader_mbedtls.elf
